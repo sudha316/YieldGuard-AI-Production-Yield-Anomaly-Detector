@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Model artifacts & local data
+artifacts/
+*.pt
+*.pkl
+*.joblib
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.pytest_cache/
